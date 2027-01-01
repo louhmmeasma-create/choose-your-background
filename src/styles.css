@@ -33,7 +33,7 @@
   --foreground: oklch(0.96 0.013 250);
   --card: oklch(0.227 0.038 258);
   --secondary: oklch(0.28 0.044 255);
-  --primary: oklch(0.823 0.14 183);
+  --primary: oklch(0.70 0.205 24);
   --muted-foreground: oklch(0.66 0.037 255);
   --border: oklch(0.32 0.04 255 / 0.65);
   --warning: oklch(0.84 0.125 75);
