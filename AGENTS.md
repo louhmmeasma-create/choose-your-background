@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## AutoSeer architecture
+- Use a shared dashboard shell around the root Outlet and individual TanStack file routes for each dashboard section, so navigation and deep links stay consistent.
+- Keep the demonstration fixture separate from any future diagnostic API; never present fixture playback as an AI model prediction or a real OBD connection.
