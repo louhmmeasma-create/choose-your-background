@@ -114,7 +114,6 @@ export function VehiclePage() {
         <div>
           <div className="eyebrow">DEMONSTRATION VEHICLE</div>
           <h2>{vehicle}</h2>
-          <Pill>Simulation mode</Pill>
           <div className="vehicle-details">
             <div>
               <small>Model year</small>

@@ -155,10 +155,6 @@ export function DashboardShell({ children }: { children: ReactNode }) {
               <strong>{current.label}</strong>
             </div>
             <div className="topbar-actions">
-              <span className="mode-badge">
-                <span /> Simulation mode
-              </span>
-              <span className="top-divider" />
               <button
                 className="notification-button"
                 aria-label="Notifications"
